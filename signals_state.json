@@ -1,12 +1,14 @@
 {
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "active_signals": {
     "AAPL": 3,
     "AMZN": 3,
     "V": 4,
+    "PFE": 3,
     "CVX": 3,
     "PG": 4,
     "KO": 4,
-    "WMT": 4
+    "WMT": 4,
+    "^DJI": 3
   }
 }
