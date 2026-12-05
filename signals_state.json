@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-05",
   "active_signals": {
-    "AMZN": 3,
     "V": 4,
+    "PFE": 3,
     "PG": 4,
     "KO": 3,
-    "WMT": 4,
-    "^DJI": 3
+    "WMT": 4
   }
 }
