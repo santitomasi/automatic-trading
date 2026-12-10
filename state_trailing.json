@@ -3,7 +3,7 @@
   "start_equity": 10000.0,
   "peak_equity": 10294.019857266207,
   "created": "2026-09-01",
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "open_positions": {
     "AAPL": {
       "entry": 349.51,
@@ -20,7 +20,7 @@
       "entry": 422.16,
       "init_stop": 389.84,
       "trail_dist": 32.3178,
-      "highest": 438.12,
+      "highest": 441.49,
       "shares": 6.3369,
       "risk_amount": 204.8,
       "risk_pct": 2.0,
@@ -577,6 +577,11 @@
       "date": "2026-12-09",
       "cash_equity": 10111.13,
       "mtm_equity": 10257.54
+    },
+    {
+      "date": "2026-12-10",
+      "cash_equity": 10111.13,
+      "mtm_equity": 10254.26
     }
   ],
   "cooldowns": {
