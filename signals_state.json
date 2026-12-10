@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "active_signals": {
     "AAPL": 3,
     "AMZN": 3,
     "V": 4,
-    "PFE": 3,
-    "PG": 3,
+    "PG": 4,
     "KO": 3,
     "WMT": 4
   }
