@@ -1,9 +1,9 @@
 {
-  "equity": 10111.130623859697,
+  "equity": 10008.723301163222,
   "start_equity": 10000.0,
   "peak_equity": 10294.019857266207,
   "created": "2026-09-01",
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "open_positions": {
     "AAPL": {
       "entry": 349.51,
@@ -26,17 +26,6 @@
       "risk_pct": 2.0,
       "score": 4,
       "entry_date": "2026-11-10"
-    },
-    "CVX": {
-      "entry": 216.9,
-      "init_stop": 200.62,
-      "trail_dist": 16.2785,
-      "highest": 216.9,
-      "shares": 6.2113,
-      "risk_amount": 101.11,
-      "risk_pct": 1.0,
-      "score": 3,
-      "entry_date": "2026-12-02"
     },
     "PG": {
       "entry": 174.02,
@@ -212,6 +201,21 @@
       "pnl": -79.97,
       "R": -0.77,
       "equity_after": 10111.13,
+      "score": 3,
+      "risk_pct": 1.0,
+      "bars_held": 8
+    },
+    {
+      "ticker": "CVX",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-12",
+      "entry": 216.9,
+      "exit": 200.62,
+      "shares": 6.2113,
+      "outcome": "TRAIL",
+      "pnl": -102.41,
+      "R": -1.0,
+      "equity_after": 10008.72,
       "score": 3,
       "risk_pct": 1.0,
       "bars_held": 8
@@ -587,12 +591,18 @@
       "date": "2026-12-11",
       "cash_equity": 10111.13,
       "mtm_equity": 10089.0
+    },
+    {
+      "date": "2026-12-12",
+      "cash_equity": 10008.72,
+      "mtm_equity": 9999.13
     }
   ],
   "cooldowns": {
     "BAC": "2026-09-16",
     "JPM": "2026-11-20",
     "JNJ": "2026-10-06",
-    "AMZN": "2026-11-26"
+    "AMZN": "2026-11-26",
+    "CVX": "2026-12-12"
   }
 }
