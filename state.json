@@ -1,20 +1,10 @@
 {
-  "equity": 10241.971577858032,
+  "equity": 10135.316693623034,
   "start_equity": 10000.0,
   "peak_equity": 10944.052385987026,
   "created": "2026-07-06",
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "open_positions": {
-    "AAPL": {
-      "entry": 350.9,
-      "sl": 339.49,
-      "tp": 373.74,
-      "shares": 9.073,
-      "risk_amount": 103.52,
-      "risk_pct": 1.0,
-      "score": 3,
-      "entry_date": "2026-12-02"
-    },
     "AMZN": {
       "entry": 262.07,
       "sl": 247.06,
@@ -578,6 +568,19 @@
       "equity_after": 10241.97,
       "score": 3,
       "risk_pct": 1.0
+    },
+    {
+      "ticker": "AAPL",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-12",
+      "entry": 350.9,
+      "exit": 339.49,
+      "shares": 9.073,
+      "outcome": "SL",
+      "pnl": -106.65,
+      "equity_after": 10135.32,
+      "score": 3,
+      "risk_pct": 1.0
     }
   ],
   "equity_history": [
@@ -1080,13 +1083,18 @@
       "date": "2026-12-11",
       "cash_equity": 10241.97,
       "mtm_equity": 9978.4
+    },
+    {
+      "date": "2026-12-12",
+      "cash_equity": 10135.32,
+      "mtm_equity": 9933.1
     }
   ],
   "cooldowns": {
     "BAC": "2026-09-25",
     "UNH": "2026-11-19",
     "JPM": "2026-09-18",
-    "AAPL": "2026-11-21",
+    "AAPL": "2026-12-12",
     "JNJ": "2026-12-11",
     "NVDA": "2026-10-17",
     "MSFT": "2026-11-12",
