@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "active_signals": {
-    "V": 3,
+    "V": 4,
     "PG": 4,
     "WMT": 3
   }
